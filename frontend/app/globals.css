@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Styles personnalisés (optionnels) */
+body {
+  background-color: #0f172a; /* Fond sombre */
+  color: #ffffff; /* Texte blanc */
+}
+
+.btn-primary {
+  @apply bg-blue-600 hover:bg-blue-700 text-white;
+}
+
+.card {
+  @apply bg-gray-800 border-gray-700 rounded-lg;
+}

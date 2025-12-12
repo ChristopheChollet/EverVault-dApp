@@ -1,0 +1,13 @@
+{
+  "cSpell.words": [
+    "rainbowkit",
+    "wagmi",
+    "hardhat",
+    "solidity",
+    "ethers",
+    "aave",
+    "openzeppelin"
+  ],
+  "css.lint.unknownAtRules": "ignore"
+}
+
