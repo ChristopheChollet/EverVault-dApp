@@ -12,4 +12,5 @@ body {
 
 .card {
   @apply bg-gray-800 border-gray-700 rounded-lg;
+  @apply border border-gray-700 rounded-lg shadow-sm;
 }
