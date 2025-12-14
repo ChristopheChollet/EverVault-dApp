@@ -1,1 +1,1 @@
-# EverVault-dApp-V1
+# EverVault-dApp
